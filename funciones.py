@@ -140,7 +140,7 @@ def separar_cadena(cadena:str, separador:str) -> list:
         for i in range(len(cadena)):
             if cadena[i] == separador:
                 lista_separada.append(palabra_actual)
-                palabra_actual = "" #Tengo que resetear la palabra actual para que no se sigan acumulando las palabras anteriores
+                palabra_actual = "" 
             else:
                 palabra_actual += cadena[i]
 
