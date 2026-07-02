@@ -16,5 +16,6 @@ def mostrar_menu():
 def elegir_opcion():
     mostrar_menu()
     seleccion = ingresar_entero_rango(1, 7, "Ingrese su opcion: ", "Error: solo debe ingresar numeros", "Error: ingrese un numero del 1 al 7")
+    return seleccion
 
 
